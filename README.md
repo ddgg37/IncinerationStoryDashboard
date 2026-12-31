@@ -1,6 +1,25 @@
+
+
+
 # London residual waste treatment (2015 - 2025)
 
   I decided to build a dashboard related to recycling and waste management in England. This is an interesting topic for me as people do not care or value the cost of managing the waste we throw away. The reality is that we need to start taking seriously what we throw away and make the effort to do our best to separate different type of waste like recycling, composting or rubbish.  
+
+<p align="center">
+    <img src="screenshots/dashboard.png">
+</p>
+
+## Table of Contents
+
+- [Recycling has become far too complex topic](#recycling-has-become-far-too-complex-topic)
+- [Challenge I faced with data](#challenge-i-faced-with-data)
+- [Technology used for this project](#technology-used-for-this-project)
+- [Data Sources](#data-sources)
+- [SQL Procedures to created Master Tables (inside Procedures folder)](#sql-procedures-to-created-master-tables-inside-procedures-folder)
+- [Loading data Script (inside Scripts folder)](#loading-data-script-inside-scripts-folder)
+- [Data Conversion Scripts (inside Scripts folder)](#data-conversion-scripts-inside-scripts-folder)
+- [Tableau Data Source, Sheet, and Dashboard (inside Tableau folder)](#tableau-data-source-sheet-and-dashboard-inside-tableau-folder)
+
 
 ## Recycling has become far too complex topic
 
@@ -24,7 +43,7 @@
 - MS Excell : To view xls/csv files.
 - Tableau : This is the main tool to create the sheets and Dashboard.
 
-## Data Origin
+## Data Sources
 
 - <a href="https://www.data.gov.uk/dataset/0e0c12d8-24f6-461f-b4bc-f6d6a5bf2de5/waste-data-flow" target="_blank">Waste Recycling Data</a>
 
@@ -58,8 +77,7 @@
 
 - The Tableau project is stored inside Tableau folder
 
-> [!NOTE] 
-> The Datasets are not included in this repository as they were quite big files
+[!NOTE] The Datasets are not included in this repository as they were quite big files
 
 
 
